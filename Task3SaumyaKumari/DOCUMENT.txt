@@ -1,0 +1,78 @@
+# Customer Segmentation Using K-Means Clustering
+
+## 1. Introduction
+
+Customer segmentation is a technique used to divide customers into different groups based on their characteristics and behavior. This helps businesses understand their customers better and create targeted marketing strategies. In this project, K-Means Clustering was used to identify customer groups from the dataset.
+
+## 2. Objective
+
+The objective of this project is to perform customer segmentation using unsupervised machine learning techniques. The project aims to identify distinct customer groups and visualize them effectively.
+
+## 3. Tools and Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-Learn
+* Visual Studio Code
+
+## 4. Methodology
+
+### Data Collection
+
+The customer dataset containing demographic and spending information was used for analysis.
+
+### Data Preprocessing
+
+The dataset was cleaned and numerical features were selected. Standardization was applied to normalize the data.
+
+### Principal Component Analysis (PCA)
+
+PCA was applied to reduce the dimensionality of the dataset while preserving important information. The data was reduced to two principal components for visualization.
+
+### K-Means Clustering
+
+The K-Means algorithm was used to group customers into clusters based on similarities.
+
+### Elbow Method
+
+The Elbow Method was used to determine the optimal number of clusters by analyzing the Within Cluster Sum of Squares (WCSS).
+
+### Silhouette Score
+
+Silhouette Score was calculated to evaluate the quality of clustering and select the best number of clusters.
+
+## 5. Results
+
+The customers were successfully divided into multiple clusters. The clustering results were visualized using scatter plots. PCA helped reduce complexity while preserving meaningful patterns in the data.
+
+## 6. Business Interpretation
+
+The identified clusters can represent different customer personas such as:
+
+* High-value customers
+* Average customers
+* Budget-conscious customers
+* Potential premium customers
+
+These insights can help businesses improve marketing strategies and customer engagement.
+
+## 7. Conclusion
+
+This project demonstrated the application of PCA and K-Means Clustering for customer segmentation. The results show how unsupervised learning can be used to discover hidden patterns in customer data and support business decision-making.
+
+## 8. Future Scope
+
+* Use larger datasets for better segmentation.
+* Apply advanced clustering algorithms.
+* Build interactive dashboards for visualization.
+* Integrate customer segmentation into marketing systems.
+
+### Submitted By:
+
+Saumya
+
+### Internship:
+
+DecodeLabs Data Science Industrial Training Program 2026
